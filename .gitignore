@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Environment Variables
+.env
+.env.local
+
+# Application Specific
+uploads/
+*.log
+.DS_Store
+Thumbs.db
+store_state.json
+
+# Documentation files
+MEGA_PROMPT.md
+23gradi_coffee_style.html
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
